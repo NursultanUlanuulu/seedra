@@ -1,0 +1,98 @@
+.contacts {
+	margin-top: 32px;
+	border-radius: 24px;
+	background-color: #eaf1eb;
+	position: relative;
+	padding: 20px;
+}
+
+.con-text h1 {
+	font-weight: 600;
+	font-size: 42px;
+}
+.con-text p {
+	font-weight: 300;
+	font-size: 14px;
+	margin-top: 15px;
+	line-height: 24px;
+}
+.con-text-con {
+}
+.con-icon {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	font-weight: 600;
+	font-size: 16px;
+	color: #70737c;
+}
+
+.ico {
+	width: 40px;
+	height: 40px;
+	background-color: white;
+	border-radius: 15px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 5px;
+}
+
+.con-form {
+	background-color: white;
+	min-width: 240px;
+	margin-top: 30px;
+	border-radius: 29px;
+	padding: 20px;
+}
+.label {
+	color: gray;
+	margin-top: 10px;
+}
+input {
+	width: 100%;
+	border: 1px solid grey;
+	padding: 10px;
+	border-radius: 4px;
+}
+
+textarea {
+	width: 100%;
+	min-height: 100px;
+}
+.send-form {
+	margin-top: 10px;
+}
+.send-form button {
+	width: 100%;
+}
+.send-form span {
+	color: #70737c;
+	margin-top: 10px;
+}
+.jal {
+	position: absolute;
+	top: 0;
+	left: 0	;
+}
+
+@media (min-width: 1024px) {
+	.contacts {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+	.con-form {
+		min-width: 536px;
+	}
+	.send-form {
+		display: flex;
+		gap: 10px;
+	}
+	.send-form button {
+		width: auto;
+	}
+	.send-form span {
+		width: 200px;
+	}
+}
